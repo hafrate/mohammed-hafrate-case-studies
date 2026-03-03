@@ -1,0 +1,14 @@
+mohammed-hafrate-case-studies/
+│
+├── README.md
+├── profile.md
+├── methodology.md
+├── skills-map.md
+│
+├── case-studies/
+│   ├── telecom-finance-transformation.md
+│   ├── investment-performance-governance.md
+│   ├── regional-reporting-standardization.md
+│   └── banking-consolidation-automation.md
+│
+└── assets/ (optionnel)
